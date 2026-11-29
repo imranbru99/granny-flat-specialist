@@ -241,5 +241,7 @@ Staff: field records and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
